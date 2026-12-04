@@ -1,5 +1,6 @@
 import Header from "./components/Header.jsx";
 import MovieList from "./components/MovieList.jsx";
+import Footer from "./components/Footer.jsx";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <MovieList />
       <h1>CinemaClub</h1>
       <p>קטלוג הסרטים שלנו</p>
+      <Footer />
     </main>
   );
 }
